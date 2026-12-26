@@ -29,8 +29,8 @@ if [ ! -f build/debug.keystore ]; then
 fi
 mkdir -p ~/workspace/your_files
 $BT/apksigner sign --ks build/debug.keystore --ks-pass pass:android --key-pass pass:android \
-  --out ~/workspace/your_files/SAMiTempMail-1.0.0.apk build/aligned.apk
+  --out ~/workspace/your_files/SAMiTempMail-1.3.0.apk build/aligned.apk
 echo "== verify =="
-$BT/apksigner verify --verbose ~/workspace/your_files/SAMiTempMail-1.0.0.apk
-$BT/aapt2 dump badging ~/workspace/your_files/SAMiTempMail-1.0.0.apk | head -6
-ls -lh ~/workspace/your_files/SAMiTempMail-1.0.0.apk
+$BT/apksigner verify --verbose ~/workspace/your_files/SAMiTempMail-1.3.0.apk
+$BT/aapt2 dump badging ~/workspace/your_files/SAMiTempMail-1.3.0.apk | head -6
+ls -lh ~/workspace/your_files/SAMiTempMail-1.3.0.apk
